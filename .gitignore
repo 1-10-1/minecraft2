@@ -1,0 +1,7 @@
+.vscode/
+.idle/
+.vs/
+
+build/
+out/
+bin/
